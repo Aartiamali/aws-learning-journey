@@ -1,24 +1,29 @@
 # ☁️ AWS Learning Journey
 
 ![AWS](https://img.shields.io/badge/AWS-Learning-orange?logo=amazonaws)
-![Linux](https://img.shields.io/badge/Linux-Enthusiast-yellow?logo=linux)
+![Days](https://img.shields.io/badge/Days%20Completed-1-blue)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-brightgreen)
 
 ## 🚀 About
-Documenting my hands-on AWS & Cloud Computing learning journey as I prepare 
-for a career as a **Cloud Engineer / Cloud Support Engineer**. This repo 
-contains weekly notes, key learnings, and hands-on practice logs.
+Documenting my daily hands-on AWS & Cloud Computing learning journey as I prepare 
+for a career as a **Cloud Engineer / Cloud Support Engineer**.
+
+Every day I publish detailed notes with real-world examples, diagrams, 
+interview questions and quick-revision points, so anyone can follow along.
 
 ## 📚 Progress
 
-| Week | Topic | Status |
-|------|-------|--------|
-| [Week 1](./aws-basics/README.md) | AWS Basics & IAM | ✅ Done |
-| [Week 2](./amazon-s3/README.md) | S3 (Storage) | ✅ Done |
-| Week 3 | EC2 (Compute) |  🔄 Coming up  |
+| Day | Topics Covered |
+|-----|----------------|
+| [Day 01](./Day01/README.md) | Virtualization · Hypervisor (Type 1 & Type 2) · SDLC · Software Delivery Life Cycle |
 
 ## 🛠️ Tools & Skills
-AWS · Linux · IAM · S3 · Cloud Fundamentals
+
+| Area | Skills |
+|------|--------|
+| ☁️ **Cloud** | AWS · Cloud Computing Fundamentals |
+| 🖥️ **Virtualization** | Virtual Machines · Hypervisors (Type 1 & Type 2) |
+| 🔄 **Software Process** | SDLC · Software Delivery Life Cycle |
 
 ## 🤝 Connect with Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aartimali30)
