@@ -1,7 +1,7 @@
 # ☁️ AWS Learning Journey
 
 ![AWS](https://img.shields.io/badge/AWS-Learning-orange?logo=amazonaws)
-![Days](https://img.shields.io/badge/Days%20Completed-1-blue)
+![Days](https://img.shields.io/badge/Days%20Completed-2-blue)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-brightgreen)
 
 ## 🚀 About
@@ -16,12 +16,15 @@ interview questions and quick-revision points, so anyone can follow along.
 | Day | Topics Covered |
 |-----|----------------|
 | [Day 01](./Day01/README.md) | Virtualization · Hypervisor (Type 1 & Type 2) · SDLC · Software Delivery Life Cycle |
+| [Day 02](./Day02/README.md) | SSH · Cloud Computing · AWS Global Infrastructure · Cloud Providers · IaaS, PaaS, SaaS & FaaS |
 
 ## 🛠️ Tools & Skills
 
 | Area | Skills |
 |------|--------|
-| ☁️ **Cloud** | AWS · Cloud Computing Fundamentals |
+| ☁️ **Cloud** | AWS · Cloud Computing Fundamentals · AWS Global Infrastructure |
+| 🧱 **Service Models** | IaaS · PaaS · SaaS · FaaS (Serverless) |
+| 🔐 **Remote Access** | SSH · EC2 Linux access |
 | 🖥️ **Virtualization** | Virtual Machines · Hypervisors (Type 1 & Type 2) |
 | 🔄 **Software Process** | SDLC · Software Delivery Life Cycle |
 
